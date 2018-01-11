@@ -1,4 +1,9 @@
-### Basic Authorization
+**Prerequisite**
+* [httpclient-4.5.1.jar](http://central.maven.org/maven2/org/apache/httpcomponents/httpclient/4.5.1/httpclient-4.5.1.jar)
+* [httpcore-4.4.4.jar](http://central.maven.org/maven2/org/apache/httpcomponents/httpcore/4.4.4/httpcore-4.4.4.jar)
+* [commons-logging-1.2.jar](http://central.maven.org/maven2/commons-logging/commons-logging/1.2/commons-logging-1.2.jar)
+* [gson-2.6.2.jar](https://repo1.maven.org/maven2/com/google/code/gson/gson/2.6.2/gson-2.6.2.jar)
+
 CodeSV supports matching basic authorization requests with predefined methods. It is possible to directly match the username and password or use different matchers to do more complex assertions. You can combine more than one virtualized service to create more complex use cases as shown in the example below.
 
 It is also important to note that we use `forAnyRequest()` static method to define the default response for any request that is not matched by the other virtualized services. We use this functionality to return the unauthorized response message with status code `401` and a special header `WWW-Authenticate` set to `Basic` to tell the HTTP client to use basic authorization.
@@ -59,4 +64,4 @@ It is also important to note that we use `forAnyRequest()` static method to defi
 
 ```
 **For a complete example see:**
-[BasicAuthExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/src/test/java/com/ca/codesv/example/BasicAuthExample.java)
+[BasicAuthExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/virtualized-http-examples/src/test/java/com/ca/codesv/example/BasicAuthExample.java)

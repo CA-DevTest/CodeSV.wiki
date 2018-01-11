@@ -1,3 +1,9 @@
+**Prerequisite**
+* [httpclient-4.5.1.jar](http://central.maven.org/maven2/org/apache/httpcomponents/httpclient/4.5.1/httpclient-4.5.1.jar)
+* [httpcore-4.4.4.jar](http://central.maven.org/maven2/org/apache/httpcomponents/httpcore/4.4.4/httpcore-4.4.4.jar)
+* [commons-logging-1.2.jar](http://central.maven.org/maven2/commons-logging/commons-logging/1.2/commons-logging-1.2.jar)
+* [gson-2.6.2.jar](https://repo1.maven.org/maven2/com/google/code/gson/gson/2.6.2/gson-2.6.2.jar)
+
 ### Using HTTPs protocol
 CodeSV supports the HTTPs protocol that is easily enabled by using the `usingHttps()` method. There are three required parameters to be specified:
 *  `keystorePath` points to the location of the keystore on the file system.
@@ -73,6 +79,6 @@ private static final String KEYSTORE_PATH = HttpsExample.class.getClassLoader()
   }
 ```
 **For a complete example see:**
-[HTTPs Example](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/src/test/java/com/ca/codesv/example/HttpsExample.java)
+[HTTPs Example](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/virtualized-http-examples/src/test/java/com/ca/codesv/example/HttpsExample.java)
 
-**Required KeyStore file:** [keystore.jks](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/src/test/resources/ssl/keystore.jks)
+**Required KeyStore file:** [keystore.jks](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/virtualized-http-examples/src/test/resources/ssl/keystore.jks)

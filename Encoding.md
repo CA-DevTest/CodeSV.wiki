@@ -1,3 +1,9 @@
+**Prerequisite**
+* [httpclient-4.5.1.jar](http://central.maven.org/maven2/org/apache/httpcomponents/httpclient/4.5.1/httpclient-4.5.1.jar)
+* [httpcore-4.4.4.jar](http://central.maven.org/maven2/org/apache/httpcomponents/httpcore/4.4.4/httpcore-4.4.4.jar)
+* [commons-logging-1.2.jar](http://central.maven.org/maven2/commons-logging/commons-logging/1.2/commons-logging-1.2.jar)
+* [gson-2.6.2.jar](https://repo1.maven.org/maven2/com/google/code/gson/gson/2.6.2/gson-2.6.2.jar)
+
 ### Encoded Request and Response (Compressed Payloads)
 CodeSV supports encoded requests and can work with them effortlessly as shown in the example below. The only requirement for working with compressed payloads is to define the header `Content-Enconding` with an algorithm. At the moment supported algorithms are `deflate` and `gzip`. This means that even when a compressed payload is sent in the request, it is still possible to use body matchers e.g. JSONPath as shown in the example below.
 
@@ -68,4 +74,4 @@ The same is also applied to responses. Define the `Content-Enconding` header to 
   }
 ```
 **For a complete example see:**
-[EncodingExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/src/test/java/com/ca/codesv/example/EncodingExample.java)
+[EncodingExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/virtualized-http-examples/src/test/java/com/ca/codesv/example/EncodingExample.java)

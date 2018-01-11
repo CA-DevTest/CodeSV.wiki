@@ -1,4 +1,9 @@
-### Magic Dates
+**Prerequisite**
+* [httpclient-4.5.1.jar](http://central.maven.org/maven2/org/apache/httpcomponents/httpclient/4.5.1/httpclient-4.5.1.jar)
+* [httpcore-4.4.4.jar](http://central.maven.org/maven2/org/apache/httpcomponents/httpcore/4.4.4/httpcore-4.4.4.jar)
+* [commons-logging-1.2.jar](http://central.maven.org/maven2/commons-logging/commons-logging/1.2/commons-logging-1.2.jar)
+* [gson-2.6.2.jar](https://repo1.maven.org/maven2/com/google/code/gson/gson/2.6.2/gson-2.6.2.jar)
+
 CodeSV supports generation of magic dates. There are two possible magic dates, the first one is based on the current date that is computed when the response is created and the second one is based on information from the request.
 
 The functionality of magic dates is by default turned `ON` but it is possible to disable it with the API:
@@ -107,7 +112,7 @@ The `format` represents the date format that will be returned. It is possible to
 }
 ```
 **For a complete example see:**
-[CurrentMagicDateExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/src/test/java/com/ca/codesv/example/CurrentMagicDateExample.java)
+[CurrentMagicDateExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/virtualized-http-examples/src/test/java/com/ca/codesv/example/CurrentMagicDateExample.java)
 
 #### Magic Dates From a Source
 This type of magic date is using the pattern:
@@ -188,7 +193,7 @@ Where `source` can be any [magic string](MagicString.md) reference, `sourceForma
     }
 ```
 **For a complete example see:**
-[SourceMagicDateExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/src/test/java/com/ca/codesv/example/SourceMagicDateExample.java)
+[SourceMagicDateExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/virtualized-http-examples/src/test/java/com/ca/codesv/example/SourceMagicDateExample.java)
 
 #### Supported Patterns Names
 ```java

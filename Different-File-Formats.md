@@ -1,3 +1,8 @@
+**Prerequisite**
+* [httpclient-4.5.1.jar](http://central.maven.org/maven2/org/apache/httpcomponents/httpclient/4.5.1/httpclient-4.5.1.jar)
+* [httpcore-4.4.4.jar](http://central.maven.org/maven2/org/apache/httpcomponents/httpcore/4.4.4/httpcore-4.4.4.jar)
+* [commons-logging-1.2.jar](http://central.maven.org/maven2/commons-logging/commons-logging/1.2/commons-logging-1.2.jar)
+* [gson-2.6.2.jar](https://repo1.maven.org/maven2/com/google/code/gson/gson/2.6.2/gson-2.6.2.jar)
 
 ### Use JSON in Virtualized Response
 
@@ -133,10 +138,10 @@ private static final String RESPONSE = "JSON received!";
 ```
 
 **For a complete JSON example see:**
-[JsonExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/src/test/java/com/ca/codesv/example/JsonExample.java)
+[JsonExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/virtualized-http-examples/src/test/java/com/ca/codesv/example/JsonExample.java)
 
 **For the POJO class click**
-[here.](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/src/test/java/com/ca/codesv/example/JsonExample.java#L164)
+[here.](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/virtualized-http-examples/src/test/java/com/ca/codesv/example/JsonExample.java#L164)
 
 ### Using XML in Virtualized Response
 
@@ -257,4 +262,4 @@ private static final String XML_BODY = "<portfolio>\n"
   }
 ```
 **For a complete example see:**
-[XmlExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/src/test/java/com/ca/codesv/example/XmlExample.java)
+[XmlExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/virtualized-http-examples/src/test/java/com/ca/codesv/example/XmlExample.java)

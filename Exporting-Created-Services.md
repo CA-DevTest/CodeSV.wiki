@@ -17,4 +17,4 @@ mvn test -Dcodesv.export=/home/user/export test
 <br>
 
 **For a complete example see:**
-[ExportExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/src/test/java/com/ca/codesv/example/ExportExample.java)
+[ExportExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/virtualized-http-examples/src/test/java/com/ca/codesv/example/ExportExample.java)

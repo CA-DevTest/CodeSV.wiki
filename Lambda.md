@@ -1,3 +1,9 @@
+**Prerequisite**
+* [httpclient-4.5.1.jar](http://central.maven.org/maven2/org/apache/httpcomponents/httpclient/4.5.1/httpclient-4.5.1.jar)
+* [httpcore-4.4.4.jar](http://central.maven.org/maven2/org/apache/httpcomponents/httpcore/4.4.4/httpcore-4.4.4.jar)
+* [commons-logging-1.2.jar](http://central.maven.org/maven2/commons-logging/commons-logging/1.2/commons-logging-1.2.jar)
+* [gson-2.6.2.jar](https://repo1.maven.org/maven2/com/google/code/gson/gson/2.6.2/gson-2.6.2.jar)
+
 ### Java 8 functionality
 CodeSV also supports lambda expressions from Java 8. They can be quite easy and conventionally used as matchers or with matchers. 
 
@@ -39,4 +45,4 @@ CodeSV also supports lambda expressions from Java 8. They can be quite easy and 
 
 ```
 **For a complete example see:**
-[LambdaExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/src/test/java/com/ca/codesv/example/LambdaExample.java)
+[LambdaExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/virtualized-http-examples/src/test/java/com/ca/codesv/example/LambdaExample.java)

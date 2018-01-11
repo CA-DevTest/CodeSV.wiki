@@ -5,13 +5,11 @@
 
 [[Quick Start Guide]]
 
-[Javadoc](https://ca-devtest.github.io/CodeSV/javadoc/)
+[Javadoc](https://pages.github-isl-01.ca.com/DevTestSolutions/ipv-examples/javadoc/)
 
-[Release Notes](https://github.com/CA-DevTest/CodeSV/releases/tag/v1.2.0)
+[Release Notes](https://github-isl-01.ca.com/DevTestSolutions/ipv-examples/releases/tag/v1.1.0)
 
 [[FAQ]]
-
-[[Supported Environments]]
 
 # Code Library
 [[Overview]]
@@ -31,6 +29,8 @@
 [[Exporting Created Services]]
 
 [[HTTPs]]
+
+[[Virtualizing SOAP services]]
 
 ### Advanced Functionality
 

@@ -1,4 +1,9 @@
-### Magic Strings
+**Prerequisite**
+* [httpclient-4.5.1.jar](http://central.maven.org/maven2/org/apache/httpcomponents/httpclient/4.5.1/httpclient-4.5.1.jar)
+* [httpcore-4.4.4.jar](http://central.maven.org/maven2/org/apache/httpcomponents/httpcore/4.4.4/httpcore-4.4.4.jar)
+* [commons-logging-1.2.jar](http://central.maven.org/maven2/commons-logging/commons-logging/1.2/commons-logging-1.2.jar)
+* [gson-2.6.2.jar](https://repo1.maven.org/maven2/com/google/code/gson/gson/2.6.2/gson-2.6.2.jar)
+
 CodeSV supports generation of Magic Strings. Magic Strings are basically references to information/data from an incoming request that will be replaced with actual values in the response from the service. 
 
 Magic strings functionality is turned `ON` by default and it is possible to disable it using `disableMagicStrings()` in the API as seen in the example:
@@ -97,7 +102,7 @@ In the case of HTTP protocol the `arguments` of the request represent query para
 
 ```
 **For a complete example see:**
-[MagicStringExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/src/test/java/com/ca/codesv/example/MagicStringExample.java)
+[MagicStringExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/virtualized-http-examples/src/test/java/com/ca/codesv/example/MagicStringExample.java)
 
 ### Template Reference
 Another functionality of magic strings is to reference custom information from a request using a template. This is useful if basic magic strings are not enough for generating a custom response. To use templates you need to specify your template, using the special string matcher `matchesTemplate(String)` and  reference it by using the `template` prefix in magic strings.
@@ -164,4 +169,4 @@ public class TemplateReferenceExample {
 }
 ```
 **For a complete example see:**
-[TemplateReferenceExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/src/test/java/com/ca/codesv/example/TemplateReferenceExample.java)
+[TemplateReferenceExample](https://github.com/CA-DevTest/CodeSV/blob/master/codesv-examples/virtualized-http-examples/src/test/java/com/ca/codesv/example/TemplateReferenceExample.java)
