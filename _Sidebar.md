@@ -7,7 +7,7 @@
 
 [Javadoc](https://pages.github-isl-01.ca.com/DevTestSolutions/ipv-examples/javadoc/)
 
-[Release Notes](https://github-isl-01.ca.com/DevTestSolutions/ipv-examples/releases/tag/v1.1.0)
+[Release Notes](https://github.com/CA-DevTest/CodeSV/releases/latest)
 
 [[FAQ]]
 
