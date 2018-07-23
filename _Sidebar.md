@@ -5,7 +5,7 @@
 
 [[Quick Start Guide]]
 
-[Javadoc](https://pages.github-isl-01.ca.com/DevTestSolutions/ipv-examples/javadoc/)
+[Javadoc](https://ca-devtest.github.io/CodeSV/javadoc/)
 
 [Release Notes](https://github.com/CA-DevTest/CodeSV/releases/latest)
 
@@ -45,6 +45,8 @@
 [[Magic Strings]]
 
 [[Post Call Verification]]
+
+[[Class Repository]]
 
 
 # Acknowledgments
