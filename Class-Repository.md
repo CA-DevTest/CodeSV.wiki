@@ -131,5 +131,5 @@ vs.useTransactionWithRule(rule);
 ```
 
 **For a complete example see:**
-[Repositories examples](https://github-isl-01.ca.com/DevTestSolutions/ipv-examples/blob/develop/codesv-examples/repositories-example)
+[Repositories examples](https://github.com/CA-DevTest/CodeSV/tree/master/codesv-examples/repositories-example)
 
