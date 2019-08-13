@@ -1,8 +1,8 @@
-From release 2.0.0, CodeSV provides functionality to use transactions defined in [BlazeSV](https://www.blazemeter.com/product/mock-services/) in code to replace endpoint definitions.
+From release 2.0.0, CodeSV provides functionality to use transactions defined in [Blazemeter Mock Services](https://www.blazemeter.com/product/mock-services/) in code to replace endpoint definitions.
 
 ### Usage
 
-To select transactions from BlazeSV, should be declared `TxnRepoStore` object. Using `useTransaction` methods on store object user can specify criteria for filtering transactions.
+To select transactions from Blazemeter Mock Services, should be declared `TxnRepoStore` object. Using `useTransaction` methods on store object user can specify criteria for filtering transactions.
 
 ```java
 @TransactionCloudRepository(
