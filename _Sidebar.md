@@ -32,6 +32,8 @@
 
 [[Virtualizing SOAP services]]
 
+[[JUnit5 tests]]
+
 ### Advanced Functionality
 
 [[URL Parameters]]
