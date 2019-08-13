@@ -50,6 +50,7 @@
 
 [[Class Repository]]
 
+[[Export definitions as file]]
 
 # Acknowledgments
 
