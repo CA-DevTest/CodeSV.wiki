@@ -43,7 +43,7 @@ dependencies {
   compile 'com.broadcom.codesv:codesv-dist-jar:2.0.0'
 }
 ```
-
+## 2. Ready To Go
 The example below will allow you to run a jUnit test running an embedded virtual service using CodeSV.
 1. Add the following imports to your jUnit test class:
 
