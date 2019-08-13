@@ -52,9 +52,9 @@
 
 [[Export definitions as file]]
 
-[[Upload definitions to BlazeSV]]
+[[Upload definitions to Blazemeter Mock Services]]
 
-[[Refer to BlazeSV transactions from code]]
+[[Refer to Blazemeter Mock Services transactions from code]]
 
 # Acknowledgments
 
