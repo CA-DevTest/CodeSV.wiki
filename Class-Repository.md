@@ -109,7 +109,7 @@ public void qaResponse() {
 ```
 
 ##### UseTransactionRule
-To leverage additional information for class repositories and transactions, it is required to use a special object in your tests as the basic method `useTransaction(String txnName)` is not enough. For advance usage, CodeSV provides the `UseTransactionRule` object with fluent API for defining criteria for transactions. Afterwards the created object can be passed to the virtual server rule using the method `vs.useTransactionWithRule(UseTransactionRule rule)` to load transactions matching the created criteria to the virtual server.
+To leverage additional information for class repositories and transactions, it is required to use a special object in your tests as the basic method `useTransaction(String txnName)` is not enough. For advance usage, CodeSV provides the `UseTransactionRule` object with fluent API for defining criteria for transactions. Afterwards the created object can be passed to the transaction store using the method `store.useTransactionWithRule(UseTransactionRule rule)` to load transactions matching the created criteria to the virtual server.
 
 Defined rules use `AND` logic, so only transactions that match all defined criteria are loaded. Transaction name is an optional parameter and can be omitted if you want to load all transaction based on tags. If the transaction definition has more than one tag and you define a rule with just one tag that matches one of the tags in the list of tags then the transaction is loaded. 
 
