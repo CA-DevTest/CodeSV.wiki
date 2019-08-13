@@ -52,6 +52,10 @@
 
 [[Export definitions as file]]
 
+[[Upload definitions to BlazeSV]]
+
+[[Refer to BlazeSV transactions from code]]
+
 # Acknowledgments
 
 [[Third Party Acknowledgments]]
