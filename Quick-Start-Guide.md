@@ -22,9 +22,9 @@ To add the CodeSV product dependency to your Maven project follow these steps:
 2. Add the CodeSV product dependency:
 ```xml
 <dependency>
-  <groupId>com.ca.codesv</groupId>
+  <groupId>com.broadcom.codesv</groupId>
   <artifactId>codesv-dist-jar</artifactId>
-  <version>1.2.0</version>
+  <version>2.0.0</version>
 </dependency>
 ```
 ### Gradle Setup
@@ -40,7 +40,7 @@ repositories {
 2. Add the CodeSV product dependency:
 ```groovy
 dependencies {
-  compile 'com.ca.codesv:codesv-dist-jar:1.2.0'
+  compile 'com.broadcom.codesv:codesv-dist-jar:2.0.0'
 }
 ```
 
@@ -50,18 +50,7 @@ dependencies {
 
    This opens the CodeSV project page in GitHub.
 
-2. Click Release.
-
-![getting started1](https://github.com/CA-DevTest/CodeSV/blob/master/wiki/images/gettingstarted_image.png)
-
-
-3. Download the zip file for the latest release.
-   You can also clone the project by clicking Clone or download on the main page.
-4. Extract the downloaded **codesv-dist-`<version>`.zip** file.
-5. Add the .jar files in the lib directory as dependencies to your project classpath.
-6. Add the codesv-*.jar files to your project classpath.
-
-## 2. Ready To Go
+## Ready To Go
 The example below will allow you to run a jUnit test running an embedded virtual service using CodeSV.
 1. Add the following imports to your jUnit test class:
 
