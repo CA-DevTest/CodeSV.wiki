@@ -46,36 +46,33 @@ Once the class repository is created, it is required to provide information abou
 
 Note that the creation of the `VirtualServerRule` object is different than in other examples. To be able to find the class repositories in the project, it is **required** to provide this object to the `VirtualServerRule` like this:
 ```java
-  @Rule
-  @TransactionClassRepository(repoClasses = {DefaultRepository.class})
-  public VirtualServerRule vs = new VirtualServerRule(this);
+@TransactionClassRepository(repoClasses = {DefaultRepository.class})
+public class ClassRepositoryExample {
+ @Rule
+ public VirtualServerRule vs = new VirtualServerRule();
+ private TxnRepoStore store = new TxnRepoStoreBuilder().build(this);
 ```
 
 After the `VirtualServerRule` is successfully created and it is found the defined class repositories, we can use its object and method `useTransaction(String txnName)` to load the transactions from class repositories by the names provided in the `@TransactionDefinition` annotation. 
 
 **Full Test Class:**
 ```java
+@TransactionClassRepository(repoClasses = {DefaultRepository.class})
 public class ClassRepositoryExample {
-  @Rule
-  @TransactionClassRepository(repoClasses = {DefaultRepository.class})
-  public VirtualServerRule vs = new VirtualServerRule(this);
-
+@Rule
+public VirtualServerRule vs = new VirtualServerRule();
+private TxnRepoStore store = new TxnRepoStoreBuilder().build(this);
   @Test
   public void simpleMultipleCallTest() throws Exception { 
     String simpleTransactionName = "simpleResponse";
     String commonTransactionName = "commonResponse";
-
-    vs.useTransaction(simpleTransactionName);
-    vs.useTransaction(commonTransactionName);
-
+    store.useTransaction(simpleTransactionName);
+    store.useTransaction(commonTransactionName);
     ServiceResult result = getResult("/simpleDefaultService");
-
     assertEquals(simpleTransactionName, result.getTxnName());
-
     result = getResult("/commonService");
     assertEquals(commonTransactionName, result.getTxnName());
   }
-
   private ServiceResult getResult(String path) throws IOException {
     HttpClient client = HttpClientBuilder.create().build();
     HttpGet request = new HttpGet(DefaultRepository.SERVICE_URL + path);
@@ -93,7 +90,7 @@ The previous example is a simple way to provide the most basic usage and does no
 This annotation is optional for class repositories. This annotation provides additional control over repositories and you can give a unique name to the whole class repository. This helps in with the definition of multiple repositories with similar transactions that all share the same name in the repositories. For example, you can define QA and DEV repositories with the same transaction name but different virtualization.
 
 ```java
-@VirtualServiceRepository(virtualServiceName = "QA service")
+@VirtualServiceRepository(serviceName = "QA service")
 public class QaRepository {
 }
 ```
@@ -117,17 +114,18 @@ Defined rules use `AND` logic, so only transactions that match all defined crite
 
 ```java
 // Loads all "myTransaction" transactions that also contain tag "COMMON" and "QA"
-UseTransactionRule rule = new UseTransactionRule.RuleBuilder("myTransaction")
+UseTransactionRule rule = UseTransactionRule.RuleBuilder.crossServiceBuilder()
+        .forTransaction("myTransaction")
         .withTag("COMMON")
         .withTag("QA")
         .build();
-vs.useTransactionWithRule(rule);
+store.useTransactionWithRule(rule);
 ```
 
 ```java
 // Loads all transaction in repositories that contain "QA" tag
-UseTransactionRule rule = new UseTransactionRule.RuleBuilder().withTag("QA").build();
-vs.useTransactionWithRule(rule);
+UseTransactionRule rule = new UseTransactionRule.RuleBuilder("QA service").withTag("QA").build();
+store.useTransactionWithRule(rule);
 ```
 
 **For a complete example see:**
