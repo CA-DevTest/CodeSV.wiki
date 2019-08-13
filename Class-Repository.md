@@ -42,9 +42,10 @@ public class DefaultRepository {
 }
 ```
 
-Once the class repository is created, it is required to provide information about it to the `VirtualServerRule` object using the `@TransactionClassRepository` annotation. This annotation has the required field `repoClasses`. This is a list of classes defining class repositories. 
+Once the class repository is created, it is required to declare a VirtualServerRule and provide information about it to the TxnRepoStore object using the @TransactionClassRepository annotation. This annotation has the required field repoClasses. This is a list of classes defining class repositories.
 
-Note that the creation of the `VirtualServerRule` object is different than in other examples. To be able to find the class repositories in the project, it is **required** to provide this object to the `VirtualServerRule` like this:
+To be able to find the class repositories in the project, it is **required** to provide this object to the TxnRepoStore like this:
+
 ```java
 @TransactionClassRepository(repoClasses = {DefaultRepository.class})
 public class ClassRepositoryExample {
@@ -53,7 +54,7 @@ public class ClassRepositoryExample {
  private TxnRepoStore store = new TxnRepoStoreBuilder().build(this);
 ```
 
-After the `VirtualServerRule` is successfully created and it is found the defined class repositories, we can use its object and method `useTransaction(String txnName)` to load the transactions from class repositories by the names provided in the `@TransactionDefinition` annotation. 
+After the VirtualServerRule and TxnRepoStore are successfully created and it is found the defined class repositories, we can use its object and method useTransaction(String txnName) to load the transactions from class repositories by the names provided in the @TransactionDefinitionannotation.
 
 **Full Test Class:**
 ```java
