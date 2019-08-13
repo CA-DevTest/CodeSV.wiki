@@ -44,13 +44,6 @@ dependencies {
 }
 ```
 
-### Manual Setup
-
-1. Access the following URL: <https://github.com/CA-DevTest/CodeSV>.
-
-   This opens the CodeSV project page in GitHub.
-
-## Ready To Go
 The example below will allow you to run a jUnit test running an embedded virtual service using CodeSV.
 1. Add the following imports to your jUnit test class:
 
