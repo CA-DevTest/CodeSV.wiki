@@ -1,4 +1,4 @@
-From release 2.0.0, CodeSV provides functionality for uploading endpoint definitions from code into [BlazeSV](https://www.blazemeter.com/product/mock-services/).
+From release 2.0.0, CodeSV provides functionality for uploading endpoint definitions from code into [Blazemeter Mock Services](https://www.blazemeter.com/product/mock-services/).
 
 ### Usage
 
