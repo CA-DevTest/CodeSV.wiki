@@ -1,5 +1,5 @@
 
-From release 2.0.0, CodeSV provides functionality for exporting endpoint definitions from code into json transaction DSL file. This way developers using CodeSV can share the artifacts they created in code with other team members who can use and augment with Mock Services UI in [BlazeSV](https://www.blazemeter.com/product/mock-services/) and spin up Mock Services hosting content imported from the code.
+From release 2.0.0, CodeSV provides functionality for exporting endpoint definitions from code into json transaction DSL file. This way developers using CodeSV can share the artifacts they created in code with other team members who can use and augment with Mock Services UI in [Blazemeter Mock Services](https://www.blazemeter.com/product/mock-services/) and spin up Mock Services hosting content imported from the code.
 
 ### Usage
 There are three available options for export.
